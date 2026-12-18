@@ -1,5 +1,15 @@
 [
     {
+        "updated_at": "2026-12-18 01:16:59",
+        "date": "2026-12-18",
+        "nav_base": 35284,
+        "nav_pred": NaN,
+        "r_pred_percent": NaN,
+        "diff_nav": NaN,
+        "acwi_percent": NaN,
+        "fx_percent": 0.21694259108467145
+    },
+    {
         "updated_at": "2026-12-17 21:57:30",
         "date": "2026-12-17",
         "nav_base": 35012,
@@ -316,16 +326,5 @@
         "acwi_percent": -0.03936073048390474,
         "fx_percent": -0.5424411673676952,
         "nav_actual": 36388
-    },
-    {
-        "updated_at": "2026-11-06 23:56:09",
-        "date": "2026-11-06",
-        "nav_base": 37729,
-        "nav_pred": 36263.041084335535,
-        "r_pred_percent": -3.8854963440972834,
-        "diff_nav": -1465.9589156644652,
-        "acwi_percent": -3.817518434414309,
-        "fx_percent": -0.0706759781786473,
-        "nav_actual": 36330
     }
 ]
