@@ -1,12 +1,12 @@
 [
     {
-        "updated_at": "2026-12-23 10:45:24",
+        "updated_at": "2026-12-23 17:37:09",
         "date": "2026-12-23",
         "nav_base": 36835,
-        "nav_pred": NaN,
-        "r_pred_percent": NaN,
-        "diff_nav": NaN,
-        "acwi_percent": NaN,
+        "nav_pred": 37114.566318457364,
+        "r_pred_percent": 0.7589692370228329,
+        "diff_nav": 279.5663184573641,
+        "acwi_percent": 0.7583416713438375,
         "fx_percent": 0.0006228424054890913
     },
     {
